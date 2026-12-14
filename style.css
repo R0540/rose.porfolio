@@ -263,6 +263,9 @@ nav a:hover {
 }
 
 /* SKILLS & HOBBIES */
+#skills {
+    text-align: center;
+}
 .skills-container,
 .hobby-container {
     display: grid;
@@ -277,7 +280,18 @@ nav a:hover {
     border-radius: 15px;
     box-shadow: 0 5px 20px #00000008;
     transition: 0.3s;
+    text-align: center;
 }
+#skills .subtitle,
+#skills .heading {
+    text-align: center !important;
+    width: 100%;
+}
+
+#skills .skill-card {
+    text-align: center !important;
+}
+
 
 .skill-card:hover,
 .hobby-card:hover {
